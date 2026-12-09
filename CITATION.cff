@@ -8,5 +8,7 @@ authors:
     given-names: Omar
 repository-code: "https://github.com/Omar-Koryakin/ai-agents-python-labs"
 url: "https://omar-koryakin.github.io"
-license: MIT
+license:
+  - MIT
+  - CC-BY-4.0
 date-released: "2026-12-09"
