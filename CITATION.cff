@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "If you use this in teaching, a paper or a report, please cite it as below."
+title: "ai-agents-python-labs"
+abstract: "17 free AI agent practice labs in Python with solutions: local models (Ollama), tools, memory, structured output, approvals, n8n"
+type: software
+authors:
+  - family-names: Koryakin
+    given-names: Omar
+repository-code: "https://github.com/Omar-Koryakin/ai-agents-python-labs"
+url: "https://omar-koryakin.github.io"
+license: MIT
+date-released: "2026-12-09"
