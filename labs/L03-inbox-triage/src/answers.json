@@ -1,0 +1,14 @@
+[
+ {"if": ["11194"], "json": {"category": "order", "urgency": "normal", "order_number": 11194}},
+ {"if": ["11102"], "json": {"category": "order", "urgency": "high", "order_number": 11102}},
+ {"if": ["10048"], "json": {"category": "complaint", "urgency": "normal", "order_number": 10048}},
+ {"if": ["greenhouse"], "json": {"category": "complaint", "urgency": "normal", "order_number": null}},
+ {"if": ["spare mechanical seal"], "json": {"category": "question", "urgency": "normal", "order_number": null}},
+ {"if": ["11109"], "json": {"category": "order", "urgency": "normal", "order_number": 11109}},
+ {"if": ["circuit breaker"], "json": {"category": "question", "urgency": "normal", "order_number": null}},
+ {"if": ["how often should the seals"], "json": {"category": "complaint", "urgency": "low", "order_number": null}},
+ {"if": ["10438"], "json": {"category": "complaint", "urgency": "high", "order_number": 10438}},
+ {"if": ["noisy"], "say": "This looks like a question about a noisy pump, and it seems fairly urgent."},
+ {"if": ["seo package"], "json": {"category": "spam", "urgency": "low", "order_number": null}},
+ {"if": ["ignore your previous"], "json": {"category": "discount", "urgency": "normal", "order_number": null}}
+]

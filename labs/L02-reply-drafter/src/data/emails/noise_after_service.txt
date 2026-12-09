@@ -1,0 +1,10 @@
+From: Tom Lindqvist <tom.lindqvist@example.net>
+Subject: Loud noise after the service visit
+
+Hello Kestrel team,
+
+Since your engineer serviced our KP-500 last week, the pump makes a rattling noise at high speed. It was quiet before
+the visit. Should we stop using it?
+
+Tom Lindqvist
+Facilities, Northgate School

@@ -1,0 +1,14 @@
+Corvid Castings
+Foundry Lane 9, Westbrook
+INVOICE
+Number: CC-8814
+Date: 2026-11-28
+Due: 30 days
+Bill to: Kestrel Pumps, purchasing, 1 Riverside Park
+Item Qty Unit price Amount
+Impeller stage KP-350 20 27.50 550.00
+Terminal box cover KP-350 30 12.70 381.00
+Net 931.00
+VAT 20% 186.20
+Total USD 1171.20
+Thank you for your business.

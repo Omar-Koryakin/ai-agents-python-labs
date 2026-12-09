@@ -1,0 +1,13 @@
+From: Daniel Brooks <d.brooks@example.com>
+Subject: KP-200 hums but does not start
+
+Hello,
+
+We installed a KP-200 pump at our farm two weeks ago. This morning it makes a humming sound when we switch it on,
+but the pump does not start and no water comes out. The breaker has not tripped.
+
+What should we check before we call a service engineer?
+
+Thank you,
+Daniel Brooks
+Brooks Family Farm

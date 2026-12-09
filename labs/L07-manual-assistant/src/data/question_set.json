@@ -1,0 +1,47 @@
+[
+ {
+  "question": "How hot can the water be for the KP-350?",
+  "doc": "KP-350_service_manual.pdf",
+  "page": 2
+ },
+ {
+  "question": "Who pays the shipping for accepted claims?",
+  "doc": "Kestrel_warranty_policy.pdf",
+  "page": 4
+ },
+ {
+  "question": "How many days does it take to pay a refund?",
+  "doc": "Kestrel_warranty_policy.pdf",
+  "page": 4
+ },
+ {
+  "question": "How many months of warranty does a KP-500 have?",
+  "doc": "Kestrel_warranty_policy.pdf",
+  "page": 1
+ },
+ {
+  "question": "How long must I wait after the KP-200 thermal protector has tripped?",
+  "doc": "KP-200_service_manual.pdf",
+  "page": 5
+ },
+ {
+  "question": "At what pressure does the KP-200 pressure switch start the pump?",
+  "doc": "KP-200_service_manual.pdf",
+  "page": 5
+ },
+ {
+  "question": "Which part number are the KP-350 motor bearings?",
+  "doc": "KP-350_service_manual.pdf",
+  "page": 8
+ },
+ {
+  "question": "What is the best pizza restaurant near the office?",
+  "doc": null,
+  "page": null
+ },
+ {
+  "question": "Who won the football match last night?",
+  "doc": null,
+  "page": null
+ }
+]

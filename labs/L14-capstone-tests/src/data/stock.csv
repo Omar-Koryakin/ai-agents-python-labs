@@ -1,0 +1,4 @@
+model,warehouse,on_hand,reserved,next_delivery,next_qty
+KP-200,Main,46,12,2026-12-02,40
+KP-350,Main,9,7,2026-11-30,20
+KP-500,Main,3,3,2026-12-14,6

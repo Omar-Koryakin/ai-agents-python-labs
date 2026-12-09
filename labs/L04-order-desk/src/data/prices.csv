@@ -1,0 +1,4 @@
+model,list_price,delivery_fee,lead_days_in_stock,lead_days_backorder
+KP-200,640.00,35.00,3,10
+KP-350,1890.00,60.00,3,14
+KP-500,4750.00,120.00,3,21

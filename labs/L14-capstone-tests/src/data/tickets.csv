@@ -1,0 +1,321 @@
+ticket_id,opened,customer_id,model,issue,status,hours
+T0001,2026-01-03,C011,KP-200,no start,closed,0.5
+T0002,2026-01-04,C043,KP-350,noise,closed,6
+T0003,2026-01-05,C030,KP-500,breaker trips,closed,4
+T0004,2026-01-06,C057,KP-200,maintenance,closed,2
+T0005,2026-01-07,C030,KP-350,no start,closed,6
+T0006,2026-01-08,C004,KP-200,installation,closed,6
+T0007,2026-01-09,C012,KP-200,low pressure,closed,0.5
+T0008,2026-01-10,C032,KP-200,low pressure,closed,2
+T0009,2026-01-11,C006,KP-200,installation,closed,1.5
+T0010,2026-01-12,C041,KP-500,low pressure,closed,2
+T0011,2026-01-13,C018,KP-200,maintenance,closed,0.5
+T0012,2026-01-14,C023,KP-350,leak,closed,1.5
+T0013,2026-01-15,C030,KP-200,noise,closed,1
+T0014,2026-01-16,C048,KP-500,low pressure,closed,6
+T0015,2026-01-17,C004,KP-200,maintenance,closed,1
+T0016,2026-01-18,C021,KP-200,installation,closed,1.5
+T0017,2026-01-19,C044,KP-350,no start,closed,4
+T0018,2026-01-20,C033,KP-200,noise,closed,1.5
+T0019,2026-01-21,C030,KP-200,breaker trips,closed,3
+T0020,2026-01-22,C041,KP-200,no start,closed,0.5
+T0021,2026-01-23,C047,KP-200,maintenance,closed,3
+T0022,2026-01-24,C036,KP-200,no start,closed,0.5
+T0023,2026-01-25,C045,KP-500,breaker trips,closed,0.5
+T0024,2026-01-26,C013,KP-350,breaker trips,closed,0.5
+T0025,2026-01-27,C044,KP-350,breaker trips,closed,0.5
+T0026,2026-01-28,C052,KP-200,breaker trips,closed,2
+T0027,2026-01-29,C008,KP-200,installation,closed,4
+T0028,2026-01-30,C022,KP-500,maintenance,closed,4
+T0029,2026-01-31,C022,KP-200,low pressure,closed,6
+T0030,2026-02-01,C058,KP-200,low pressure,closed,1
+T0031,2026-02-02,C010,KP-200,leak,closed,1.5
+T0032,2026-02-03,C002,KP-200,low pressure,closed,6
+T0033,2026-02-04,C042,KP-350,installation,closed,1
+T0034,2026-02-05,C019,KP-200,noise,closed,1.5
+T0035,2026-02-06,C009,KP-200,maintenance,closed,2
+T0036,2026-02-07,C044,KP-200,no start,closed,0.5
+T0037,2026-02-08,C018,KP-350,low pressure,closed,1
+T0038,2026-02-09,C041,KP-200,maintenance,closed,0.5
+T0039,2026-02-10,C001,KP-350,maintenance,closed,6
+T0040,2026-02-11,C041,KP-350,low pressure,closed,4
+T0041,2026-02-12,C039,KP-350,leak,closed,2
+T0042,2026-02-13,C051,KP-350,noise,closed,1
+T0043,2026-02-14,C027,KP-200,installation,closed,1.5
+T0044,2026-02-15,C011,KP-200,low pressure,closed,3
+T0045,2026-02-16,C003,KP-350,leak,closed,4
+T0046,2026-02-17,C050,KP-500,breaker trips,closed,6
+T0047,2026-02-18,C022,KP-350,breaker trips,closed,4
+T0048,2026-02-19,C019,KP-200,installation,closed,2
+T0049,2026-02-20,C039,KP-200,maintenance,closed,1
+T0050,2026-02-21,C035,KP-350,low pressure,closed,1
+T0051,2026-02-22,C039,KP-200,leak,closed,2
+T0052,2026-02-23,C044,KP-500,breaker trips,closed,6
+T0053,2026-02-24,C039,KP-200,installation,closed,6
+T0054,2026-02-25,C028,KP-200,low pressure,closed,3
+T0055,2026-02-26,C038,KP-200,leak,closed,4
+T0056,2026-02-27,C055,KP-500,maintenance,closed,3
+T0057,2026-02-28,C055,KP-350,breaker trips,closed,1.5
+T0058,2026-03-01,C056,KP-200,installation,closed,4
+T0059,2026-03-02,C017,KP-350,installation,closed,1.5
+T0060,2026-03-03,C040,KP-350,no start,closed,1
+T0061,2026-03-04,C051,KP-200,noise,closed,2
+T0062,2026-03-05,C026,KP-200,leak,closed,0.5
+T0063,2026-03-06,C056,KP-200,noise,closed,3
+T0064,2026-03-07,C049,KP-350,low pressure,closed,2
+T0065,2026-03-08,C005,KP-200,leak,closed,3
+T0066,2026-03-09,C047,KP-200,breaker trips,closed,1.5
+T0067,2026-03-10,C059,KP-200,breaker trips,closed,0.5
+T0068,2026-03-11,C055,KP-200,breaker trips,closed,2
+T0069,2026-03-12,C039,KP-350,noise,closed,1.5
+T0070,2026-03-13,C040,KP-500,installation,closed,1
+T0071,2026-03-14,C053,KP-350,breaker trips,closed,1
+T0072,2026-03-15,C008,KP-200,noise,closed,2
+T0073,2026-03-16,C030,KP-200,noise,closed,3
+T0074,2026-03-17,C039,KP-200,installation,closed,1.5
+T0075,2026-03-18,C041,KP-200,leak,closed,2
+T0076,2026-03-19,C016,KP-200,maintenance,closed,2
+T0077,2026-03-20,C015,KP-200,maintenance,closed,4
+T0078,2026-03-21,C039,KP-500,leak,closed,1.5
+T0079,2026-03-22,C048,KP-200,installation,closed,4
+T0080,2026-03-23,C016,KP-200,no start,closed,1.5
+T0081,2026-03-24,C028,KP-200,breaker trips,closed,6
+T0082,2026-03-25,C041,KP-350,maintenance,closed,3
+T0083,2026-03-26,C050,KP-350,installation,closed,1.5
+T0084,2026-03-27,C050,KP-350,installation,closed,2
+T0085,2026-03-28,C015,KP-200,noise,closed,0.5
+T0086,2026-03-29,C043,KP-200,no start,closed,3
+T0087,2026-03-30,C040,KP-350,low pressure,closed,2
+T0088,2026-03-31,C019,KP-350,noise,closed,2
+T0089,2026-04-01,C057,KP-500,noise,closed,0.5
+T0090,2026-04-02,C052,KP-200,maintenance,closed,3
+T0091,2026-04-03,C052,KP-200,maintenance,closed,1
+T0092,2026-04-04,C014,KP-200,leak,closed,3
+T0093,2026-04-05,C049,KP-200,low pressure,closed,1.5
+T0094,2026-04-06,C035,KP-500,noise,closed,4
+T0095,2026-04-07,C019,KP-200,no start,closed,1
+T0096,2026-04-08,C017,KP-500,low pressure,closed,1.5
+T0097,2026-04-09,C013,KP-200,installation,closed,1
+T0098,2026-04-10,C040,KP-200,breaker trips,closed,2
+T0099,2026-04-11,C042,KP-350,maintenance,closed,0.5
+T0100,2026-04-12,C058,KP-350,low pressure,closed,4
+T0101,2026-04-13,C046,KP-200,low pressure,closed,0.5
+T0102,2026-04-14,C054,KP-200,low pressure,closed,1
+T0103,2026-04-15,C013,KP-200,low pressure,closed,3
+T0104,2026-04-16,C010,KP-350,breaker trips,closed,1.5
+T0105,2026-04-17,C018,KP-200,maintenance,closed,2
+T0106,2026-04-18,C030,KP-200,no start,closed,3
+T0107,2026-04-19,C006,KP-350,installation,closed,3
+T0108,2026-04-20,C038,KP-350,breaker trips,closed,1.5
+T0109,2026-04-21,C041,KP-200,noise,closed,1.5
+T0110,2026-04-22,C053,KP-200,installation,closed,1
+T0111,2026-04-23,C047,KP-200,installation,closed,4
+T0112,2026-04-24,C047,KP-350,breaker trips,closed,6
+T0113,2026-04-25,C045,KP-200,breaker trips,closed,1.5
+T0114,2026-04-26,C013,KP-500,breaker trips,closed,1.5
+T0115,2026-04-27,C018,KP-500,leak,closed,1.5
+T0116,2026-04-28,C011,KP-200,low pressure,closed,3
+T0117,2026-04-29,C045,KP-200,no start,closed,3
+T0118,2026-04-30,C017,KP-500,no start,closed,3
+T0119,2026-05-01,C044,KP-350,noise,closed,3
+T0120,2026-05-02,C013,KP-500,no start,closed,4
+T0121,2026-05-03,C035,KP-350,maintenance,closed,2
+T0122,2026-05-04,C035,KP-200,noise,closed,6
+T0123,2026-05-05,C039,KP-200,leak,closed,1.5
+T0124,2026-05-06,C052,KP-200,maintenance,closed,4
+T0125,2026-05-07,C011,KP-350,maintenance,closed,1.5
+T0126,2026-05-08,C015,KP-200,maintenance,closed,6
+T0127,2026-05-09,C039,KP-500,maintenance,closed,4
+T0128,2026-05-10,C044,KP-200,low pressure,closed,3
+T0129,2026-05-11,C008,KP-200,low pressure,closed,1
+T0130,2026-05-12,C036,KP-200,leak,closed,0.5
+T0131,2026-05-13,C020,KP-350,breaker trips,closed,2
+T0132,2026-05-14,C046,KP-200,installation,closed,4
+T0133,2026-05-15,C056,KP-200,no start,closed,3
+T0134,2026-05-16,C048,KP-200,low pressure,closed,3
+T0135,2026-05-17,C052,KP-500,leak,closed,0.5
+T0136,2026-05-18,C028,KP-200,low pressure,closed,4
+T0137,2026-05-19,C003,KP-200,low pressure,closed,3
+T0138,2026-05-20,C026,KP-200,no start,closed,6
+T0139,2026-05-21,C008,KP-350,noise,closed,1.5
+T0140,2026-05-22,C014,KP-350,leak,closed,4
+T0141,2026-05-23,C020,KP-350,leak,closed,2
+T0142,2026-05-24,C042,KP-200,noise,closed,6
+T0143,2026-05-25,C027,KP-350,breaker trips,closed,4
+T0144,2026-05-26,C036,KP-350,no start,closed,2
+T0145,2026-05-27,C004,KP-200,low pressure,closed,4
+T0146,2026-05-28,C006,KP-200,noise,closed,6
+T0147,2026-05-29,C036,KP-500,maintenance,closed,1
+T0148,2026-05-30,C038,KP-350,no start,closed,2
+T0149,2026-05-31,C017,KP-200,noise,closed,6
+T0150,2026-06-01,C012,KP-200,breaker trips,closed,6
+T0151,2026-06-02,C032,KP-200,maintenance,closed,4
+T0152,2026-06-03,C036,KP-200,breaker trips,closed,2
+T0153,2026-06-04,C002,KP-200,maintenance,closed,2
+T0154,2026-06-05,C017,KP-200,low pressure,closed,1.5
+T0155,2026-06-06,C008,KP-200,breaker trips,closed,1.5
+T0156,2026-06-07,C040,KP-200,installation,closed,0.5
+T0157,2026-06-08,C028,KP-200,noise,closed,6
+T0158,2026-06-09,C024,KP-200,low pressure,closed,1
+T0159,2026-06-10,C055,KP-500,leak,closed,3
+T0160,2026-06-11,C011,KP-500,breaker trips,closed,1
+T0161,2026-06-13,C006,KP-200,no start,closed,1.5
+T0162,2026-06-14,C060,KP-350,low pressure,closed,2
+T0163,2026-06-15,C035,KP-350,no start,closed,0.5
+T0164,2026-06-16,C037,KP-200,low pressure,closed,2
+T0165,2026-06-17,C035,KP-200,no start,closed,2
+T0166,2026-06-18,C044,KP-200,no start,closed,6
+T0167,2026-06-19,C042,KP-350,noise,closed,1
+T0168,2026-06-20,C005,KP-200,noise,closed,1
+T0169,2026-06-21,C034,KP-500,leak,closed,0.5
+T0170,2026-06-22,C003,KP-200,maintenance,closed,0.5
+T0171,2026-06-23,C033,KP-200,installation,closed,0.5
+T0172,2026-06-24,C036,KP-200,leak,closed,3
+T0173,2026-06-25,C050,KP-200,leak,closed,1
+T0174,2026-06-26,C018,KP-350,installation,closed,6
+T0175,2026-06-27,C036,KP-200,no start,closed,1.5
+T0176,2026-06-28,C004,KP-200,leak,closed,1
+T0177,2026-06-29,C037,KP-200,installation,closed,6
+T0178,2026-06-30,C035,KP-500,maintenance,closed,1.5
+T0179,2026-07-01,C005,KP-200,low pressure,closed,2
+T0180,2026-07-02,C059,KP-350,breaker trips,closed,2
+T0181,2026-07-03,C020,KP-200,installation,closed,2
+T0182,2026-07-04,C046,KP-200,installation,closed,4
+T0183,2026-07-05,C048,KP-200,noise,closed,3
+T0184,2026-07-06,C028,KP-350,low pressure,closed,2
+T0185,2026-07-07,C005,KP-200,installation,closed,0.5
+T0186,2026-07-08,C020,KP-500,leak,closed,4
+T0187,2026-07-09,C058,KP-200,no start,closed,4
+T0188,2026-07-10,C054,KP-200,installation,closed,1.5
+T0189,2026-07-11,C026,KP-200,no start,closed,6
+T0190,2026-07-12,C038,KP-200,leak,closed,4
+T0191,2026-07-13,C017,KP-350,leak,closed,6
+T0192,2026-07-14,C047,KP-350,breaker trips,closed,1
+T0193,2026-07-15,C049,KP-200,leak,closed,6
+T0194,2026-07-16,C008,KP-200,no start,closed,0.5
+T0195,2026-07-17,C022,KP-200,leak,closed,3
+T0196,2026-07-18,C018,KP-500,breaker trips,closed,3
+T0197,2026-07-19,C046,KP-200,low pressure,closed,4
+T0198,2026-07-20,C017,KP-200,low pressure,closed,6
+T0199,2026-07-21,C045,KP-200,leak,closed,4
+T0200,2026-07-22,C011,KP-350,no start,closed,3
+T0201,2026-07-23,C032,KP-200,leak,closed,3
+T0202,2026-07-24,C013,KP-350,installation,closed,1.5
+T0203,2026-07-25,C057,KP-350,maintenance,closed,4
+T0204,2026-07-26,C040,KP-350,maintenance,closed,6
+T0205,2026-07-27,C057,KP-200,leak,closed,4
+T0206,2026-07-28,C057,KP-350,low pressure,closed,3
+T0207,2026-07-29,C017,KP-200,maintenance,closed,2
+T0208,2026-07-30,C015,KP-200,installation,closed,1
+T0209,2026-07-31,C055,KP-350,noise,closed,6
+T0210,2026-08-01,C037,KP-200,breaker trips,closed,1
+T0211,2026-08-02,C022,KP-200,low pressure,closed,0.5
+T0212,2026-08-03,C010,KP-200,no start,closed,3
+T0213,2026-08-04,C004,KP-200,breaker trips,closed,6
+T0214,2026-08-05,C010,KP-350,installation,closed,3
+T0215,2026-08-06,C040,KP-200,no start,closed,4
+T0216,2026-08-07,C017,KP-350,leak,closed,3
+T0217,2026-08-08,C033,KP-350,noise,closed,3
+T0218,2026-08-09,C006,KP-200,installation,closed,0.5
+T0219,2026-08-10,C031,KP-350,installation,closed,1.5
+T0220,2026-08-11,C031,KP-200,low pressure,closed,1
+T0221,2026-08-12,C034,KP-200,low pressure,closed,1.5
+T0222,2026-08-13,C042,KP-350,noise,closed,1
+T0223,2026-08-14,C054,KP-350,noise,closed,6
+T0224,2026-08-15,C017,KP-350,noise,closed,0.5
+T0225,2026-08-16,C035,KP-500,installation,closed,1
+T0226,2026-08-17,C039,KP-500,leak,closed,2
+T0227,2026-08-18,C007,KP-350,breaker trips,closed,4
+T0228,2026-08-19,C017,KP-200,low pressure,closed,3
+T0229,2026-08-20,C032,KP-200,breaker trips,closed,6
+T0230,2026-08-21,C053,KP-200,noise,closed,2
+T0231,2026-08-22,C042,KP-200,low pressure,closed,0.5
+T0232,2026-08-23,C036,KP-200,noise,closed,1
+T0233,2026-08-24,C051,KP-200,installation,closed,6
+T0234,2026-08-25,C039,KP-500,leak,closed,0.5
+T0235,2026-08-26,C005,KP-200,noise,closed,3
+T0236,2026-08-27,C038,KP-200,noise,closed,4
+T0237,2026-08-28,C041,KP-200,breaker trips,closed,6
+T0238,2026-08-29,C048,KP-200,low pressure,closed,6
+T0239,2026-08-30,C051,KP-350,breaker trips,closed,0.5
+T0240,2026-08-31,C046,KP-350,low pressure,closed,1
+T0241,2026-09-01,C013,KP-350,leak,closed,1.5
+T0242,2026-09-02,C058,KP-500,leak,closed,1
+T0243,2026-09-03,C053,KP-200,low pressure,closed,3
+T0244,2026-09-04,C015,KP-350,low pressure,closed,1
+T0245,2026-09-05,C015,KP-350,leak,closed,2
+T0246,2026-09-06,C059,KP-200,installation,closed,1
+T0247,2026-09-07,C020,KP-200,no start,closed,6
+T0248,2026-09-08,C032,KP-350,low pressure,closed,6
+T0249,2026-09-09,C026,KP-200,breaker trips,closed,3
+T0250,2026-09-10,C014,KP-200,leak,closed,2
+T0251,2026-09-11,C045,KP-200,leak,closed,3
+T0252,2026-09-12,C053,KP-200,breaker trips,closed,1.5
+T0253,2026-09-13,C008,KP-350,noise,closed,3
+T0254,2026-09-14,C022,KP-200,noise,closed,4
+T0255,2026-09-15,C025,KP-500,leak,closed,3
+T0256,2026-09-16,C002,KP-350,maintenance,closed,1
+T0257,2026-09-17,C046,KP-350,low pressure,closed,1
+T0258,2026-09-18,C049,KP-200,maintenance,closed,0.5
+T0259,2026-09-19,C030,KP-350,leak,closed,1.5
+T0260,2026-09-20,C035,KP-200,installation,closed,1.5
+T0261,2026-09-21,C048,KP-200,leak,closed,1.5
+T0262,2026-09-22,C044,KP-200,no start,closed,1
+T0263,2026-09-23,C002,KP-200,low pressure,closed,6
+T0264,2026-09-24,C034,KP-200,breaker trips,closed,1.5
+T0265,2026-09-25,C014,KP-200,installation,closed,4
+T0266,2026-09-26,C046,KP-350,breaker trips,closed,1
+T0267,2026-09-27,C023,KP-350,installation,closed,1
+T0268,2026-09-28,C011,KP-200,leak,closed,0.5
+T0269,2026-09-29,C056,KP-350,no start,closed,1
+T0270,2026-09-30,C013,KP-500,no start,closed,0.5
+T0271,2026-10-01,C016,KP-500,maintenance,closed,4
+T0272,2026-10-02,C054,KP-200,no start,closed,3
+T0273,2026-10-03,C030,KP-350,leak,closed,4
+T0274,2026-10-04,C013,KP-200,noise,closed,1
+T0275,2026-10-05,C016,KP-350,maintenance,closed,2
+T0276,2026-10-06,C018,KP-200,noise,closed,6
+T0277,2026-10-07,C050,KP-200,no start,closed,1
+T0278,2026-10-08,C040,KP-200,low pressure,closed,3
+T0279,2026-10-09,C004,KP-350,low pressure,closed,6
+T0280,2026-10-10,C020,KP-200,installation,closed,1
+T0281,2026-10-11,C037,KP-350,leak,closed,0.5
+T0282,2026-10-12,C005,KP-500,maintenance,closed,2
+T0283,2026-10-13,C004,KP-200,maintenance,closed,0.5
+T0284,2026-10-14,C048,KP-200,no start,closed,1
+T0285,2026-10-15,C022,KP-200,leak,closed,2
+T0286,2026-10-16,C012,KP-350,maintenance,closed,1
+T0287,2026-10-17,C044,KP-200,installation,closed,1.5
+T0288,2026-10-18,C056,KP-200,maintenance,closed,0.5
+T0289,2026-10-19,C045,KP-350,installation,closed,3
+T0290,2026-10-20,C032,KP-200,low pressure,closed,4
+T0291,2026-10-21,C010,KP-200,breaker trips,closed,6
+T0292,2026-10-22,C052,KP-200,noise,closed,2
+T0293,2026-10-23,C048,KP-500,low pressure,closed,2
+T0294,2026-10-24,C048,KP-350,installation,closed,1
+T0295,2026-10-25,C033,KP-200,low pressure,closed,1
+T0296,2026-10-26,C058,KP-350,maintenance,closed,6
+T0297,2026-10-27,C042,KP-350,breaker trips,closed,6
+T0298,2026-10-28,C016,KP-200,maintenance,closed,6
+T0299,2026-10-29,C014,KP-200,noise,closed,6
+T0300,2026-10-30,C001,KP-200,low pressure,closed,4
+T0301,2026-10-31,C027,KP-200,maintenance,closed,1
+T0302,2026-11-01,C054,KP-200,noise,closed,1
+T0303,2026-11-02,C049,KP-200,leak,closed,0.5
+T0304,2026-11-03,C006,KP-350,maintenance,closed,1.5
+T0305,2026-11-04,C046,KP-500,maintenance,closed,4
+T0306,2026-11-05,C013,KP-350,noise,closed,6
+T0307,2026-11-06,C025,KP-200,maintenance,closed,2
+T0308,2026-11-07,C027,KP-200,no start,closed,4
+T0309,2026-11-08,C025,KP-350,installation,closed,1
+T0310,2026-11-09,C026,KP-350,breaker trips,open,4
+T0311,2026-11-10,C048,KP-350,leak,closed,1.5
+T0312,2026-11-11,C004,KP-200,noise,open,4
+T0313,2026-11-12,C013,KP-350,maintenance,closed,0.5
+T0314,2026-11-13,C047,KP-350,maintenance,open,0.5
+T0315,2026-11-14,C050,KP-200,low pressure,closed,2
+T0316,2026-11-15,C002,KP-200,low pressure,open,4
+T0317,2026-11-16,C052,KP-350,maintenance,closed,0.5
+T0318,2026-11-17,C018,KP-200,breaker trips,closed,3
+T0319,2026-11-18,C035,KP-200,leak,open,1.5
+T0320,2026-11-19,C022,KP-500,no start,open,0.5

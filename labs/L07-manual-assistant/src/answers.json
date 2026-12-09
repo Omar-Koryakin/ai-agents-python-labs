@@ -1,0 +1,44 @@
+[
+ {
+  "if": [
+   "how hot can the water be for the kp-350?"
+  ],
+  "say": "The KP-350 can take water up to 60 degrees Celsius [1]."
+ },
+ {
+  "if": [
+   "who pays the shipping for accepted claims?"
+  ],
+  "say": "Kestrel Pumps pays the shipping for accepted claims [1]."
+ },
+ {
+  "if": [
+   "how many days does it take to pay a refund?"
+  ],
+  "say": "A refund is paid within 14 days of the decision [2]."
+ },
+ {
+  "if": [
+   "how many months of warranty does a kp-500 have?"
+  ],
+  "say": "The KP-500 has a warranty of 36 months from delivery [1]."
+ },
+ {
+  "if": [
+   "how long must i wait after the kp-200 thermal protector has tripped?"
+  ],
+  "say": "The protector switches on again by itself after about 20 minutes [1]."
+ },
+ {
+  "if": [
+   "at what pressure does the kp-200 pressure switch start the pump?"
+  ],
+  "say": "The pump starts when the pressure falls below 1.5 bar [2]."
+ },
+ {
+  "if": [
+   "which part number are the kp-350 motor bearings?"
+  ],
+  "say": "The motor bearings set has the part number K35-BRG-SET [2]."
+ }
+]

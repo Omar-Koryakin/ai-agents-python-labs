@@ -1,0 +1,4 @@
+Warranty claim
+Order 10105
+
+KP-350, serial K3-26-01102, installed 2026-02-03. The motor burned out. Our electrician says one phase was missing for a day; there is no overload relay in our panel.

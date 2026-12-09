@@ -1,0 +1,14 @@
+Alder Valves
+Unit 4, Mill Road, Northfield
+INVOICE
+Number: AV-8800
+Date: 2026-11-23
+Due: 30 days
+Bill to: Kestrel Pumps, purchasing, 1 Riverside Park
+Item Qty Unit price Amount
+Foot valve with strainer 1 inch 6 24.00 144.00
+Pressure switch 1.5 to 3.0 bar 5 18.40 92.00
+Net 236.00
+VAT 20% 47.20
+Total USD 283.20
+Thank you for your business.

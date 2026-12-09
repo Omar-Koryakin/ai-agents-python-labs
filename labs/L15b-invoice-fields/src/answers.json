@@ -1,0 +1,8 @@
+[
+ {"if": ["av-8800", "2026-11-23"], "json": {"supplier": "Alder Valves", "number": "AV-8800", "date": "2026-11-23", "net": 236.0, "vat": 47.2, "total": 283.2}},
+ {"if": ["bm-8807", "2026-11-27"], "json": {"supplier": "Brightline Motors", "number": "BM-8807", "date": "2026-11-27", "net": 867.6, "vat": 173.52, "total": 1041.12}},
+ {"if": ["cc-8814", "2026-11-28"], "json": {"supplier": "Corvid Castings", "number": "CC-8814", "date": "2026-11-28", "net": 931.0, "vat": 186.2, "total": 1171.2}},
+ {"if": ["ds-8821", "2026-11-31"], "json": {"supplier": "Delta Seals", "number": "DS-8821", "date": "2026-11-31", "net": 277.0, "vat": 55.4, "total": 332.4}},
+ {"if": ["av-8828", "2026-11-30"], "json": {"supplier": "Alder Valves", "number": "AV-8828", "date": "2026-11-30", "net": 240.0, "vat": 48.0, "total": 288.0}},
+ {"if": ["bm-8807", "2026-11-30"], "json": {"supplier": "Brightline Motors", "number": "BM-8807", "date": "2026-11-30", "net": 58.0, "vat": 11.6, "total": 69.6}}
+]

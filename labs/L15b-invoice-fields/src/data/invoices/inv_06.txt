@@ -1,0 +1,13 @@
+Brightline Motors
+22 Canal Street, Eastport
+INVOICE
+Number: BM-8807
+Date: 2026-11-30
+Due: 30 days
+Bill to: Kestrel Pumps, purchasing, 1 Riverside Park
+Item Qty Unit price Amount
+Motor bearings set 5 11.60 58.00
+Net 58.00
+VAT 20% 11.60
+Total USD 69.60
+Thank you for your business.

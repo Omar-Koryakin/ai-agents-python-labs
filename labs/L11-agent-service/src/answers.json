@@ -1,0 +1,11 @@
+[
+ {"if": ["order 10422", "delivered"],
+  "json": {"reply": "Hi Aisha, thank you for writing to us. We are sorry that your order has not arrived yet. We are checking where it is and we will keep you informed as soon as we know more."},
+  "say": "Hi Aisha, thank you for writing to us. We are sorry that your order has not arrived yet. We are checking where it is and we will keep you informed as soon as we know more."},
+ {"if": ["hums"],
+  "json": {"reply": "Hello Daniel, thank you for your message. Please switch the pump off and check that it is primed and that nothing blocks the impeller. If it still hums, write back with your order number and we will send an engineer."},
+  "say": "Hello Daniel, thank you for your message. Please switch the pump off and check that it is primed and that nothing blocks the impeller. If it still hums, write back with your order number and we will send an engineer."},
+ {"if": [],
+  "json": {"reply": "Hello, thank you for writing to Kestrel Pumps. A colleague will read your message today and answer you personally."},
+  "say": "Hello, thank you for writing to Kestrel Pumps. A colleague will read your message today and answer you personally."}
+]

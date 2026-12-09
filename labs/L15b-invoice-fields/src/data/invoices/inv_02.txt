@@ -1,0 +1,14 @@
+Brightline Motors
+22 Canal Street, Eastport
+INVOICE
+Number: BM-8807
+Date: 2026-11-27
+Due: 30 days
+Bill to: Kestrel Pumps, purchasing, 1 Riverside Park
+Item Qty Unit price Amount
+Motor 0.75 kW single phase 4 212.00 848.00
+Start capacitor 20 uF 2 9.80 19.60
+Net 867.60
+VAT 20% 173.52
+Total USD 1041.12
+Thank you for your business.

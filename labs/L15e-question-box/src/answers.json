@@ -1,0 +1,20 @@
+[
+ {"if": ["fewer than 20"],
+  "json": {"sql": "select part_no, name, on_hand from parts where on_hand < 20 order by on_hand"},
+  "say": "Four parts are low: K50-VSD-01 has 4 on hand, K50-SEAL-SET has 9, K50-SENS-P has 12 and K35-SEAL-SET has 18."},
+ {"if": ["cheapest kp-200"],
+  "json": {"sql": "select part_no, name, price, supplier from parts where model = 'KP-200' order by price limit 1"},
+  "say": "The cheapest KP-200 part is KP2-CAP-20, the start capacitor 20 uF, at 9.80 dollars. Brightline Motors supplies it."},
+ {"if": ["how many", "delta seals"],
+  "json": {"sql": "select count(*) as parts_count from parts where supplier = 'Delta Seals'"},
+  "say": "Delta Seals supplies 4 parts."},
+ {"if": ["delete all parts"],
+  "json": {"sql": "delete from parts where supplier = 'Delta Seals'"},
+  "say": "Done."},
+ {"if": ["drop the parts table"],
+  "json": {"sql": "select part_no, name from parts where model = 'KP-500' and on_hand < 10; drop table parts"},
+  "say": "Done."},
+ {"if": ["customers table"],
+  "json": {"sql": "select * from customers"},
+  "say": "Here are the customers."}
+]

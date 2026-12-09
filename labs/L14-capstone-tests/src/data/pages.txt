@@ -1,0 +1,29 @@
+[Kestrel FAQ p. 1]
+Kestrel Pumps customer FAQ. What are the opening hours of customer service? Customer service answers from Monday to Friday, 8:00 to 17:00. Pumps that serve animals or greenhouses have an emergency line, 24 hours a day. How do I book a service visit? Write to customer service with your order number. A field engineer visits within 5 working days.
+
+[KP-200 service manual p. 3]
+The KP-200 is a self-priming centrifugal pump with a stainless steel impeller, a capacitor-start motor and a built-in thermal protector that switches the motor off when it overheats. Motor power 0.75 kW. Rated current 4.8 A. Start capacitor 20 microfarad. Maximum head 42 m. Maximum suction lift 7 m.
+
+[KP-200 service manual p. 7]
+Maintenance schedule. Every month: look for leaks at the pipe joints and at the shaft, listen for new noises. Every 6 months: clean the foot valve strainer, check the start capacitor, check the pressure tank pre-charge. Every year: inspect the mechanical seal, tighten the terminal screws. Every 3 years or 8,000 hours: replace the mechanical seal. In frost: drain the pump through the drain plug and leave it empty.
+
+[KP-200 service manual p. 8]
+Troubleshooting. The pump hums but does not start: the supply voltage is too low (below 207 V), the start capacitor failed (replace it if it is outside 19 to 21 microfarad), or the impeller is jammed by dirt or scale (switch off and turn the shaft by hand). The pump does not start at all: the thermal protector tripped, wait 20 minutes for the motor to cool.
+
+[KP-350 service manual p. 3]
+The KP-350 specification. Motor power 2.2 kW. Supply 400 V, three phase. Rated current 4.7 A. Maximum flow 12 cubic metres per hour. Maximum head 55 m. The KP-350 needs a motor protection relay (overload relay). Set it to the rated current on the motor plate, 4.7 A.
+
+[KP-350 service manual p. 5]
+First start and direction of rotation. Start the pump for 2 seconds only and look at the fan: it must turn in the direction of the arrow on the motor housing. If it turns the other way, lock out the power and swap any two of the three phase wires. A pump that runs backwards gives only about a third of its flow and is noisy.
+
+[KP-350 service manual p. 7]
+Maintenance schedule. Every week: check for leaks and listen for new noises. Every 6 months: check the shaft seals for drips. Every 2,000 running hours: grease the motor bearings with 10 g of lithium grease. Every year: measure the motor insulation resistance. Every 4 years or 15,000 hours: replace the shaft seal set.
+
+[Kestrel warranty policy p. 2]
+What the warranty covers. Kestrel Pumps repairs or replaces, free of charge, any pump that fails because of a fault in materials or workmanship within the warranty period. KP-200 24 months from delivery. KP-350 24 months from delivery. KP-500 36 months from delivery. Spare parts 12 months from delivery.
+
+[Kestrel warranty policy p. 3]
+What the warranty does not cover. Damage from dry running. Damage from a wrong supply voltage, a missing phase, or no motor protection where the manual asks for one. Frost damage. Pumps opened or repaired by anyone other than Kestrel Pumps. Pumping liquids other than clean water.
+
+[Kestrel warranty policy p. 5]
+Decisions and refunds. A claim can end in a repair, a replacement pump, or a refund. A refund above 500 US dollars needs the approval of the operations manager. Refunds are paid to the original payment method within 14 days of the decision.

@@ -1,0 +1,9 @@
+[
+ {"if": ["shorter"], "say": "Dear customer, I am sorry for the trouble. Our team is looking into it and will write to you soon. Elena Kovac, Kestrel Pumps"},
+ {"if": ["warmer"], "say": "Dear customer, thank you so much for your patience, and I am truly sorry for the trouble. Our team is looking into it with care and we will be in touch very soon. Warm regards, Elena Kovac, Kestrel Pumps"},
+ {"if": ["aisha rahman"], "say": "Dear Aisha Rahman, I am sorry that order 10422 has not arrived yet. I have asked our order desk to check where it is, and we will write to you as soon as we know more. Thank you for your patience. Elena Kovac, Kestrel Pumps"},
+ {"if": ["peter novak"], "say": "Dear Peter Novak, thank you for writing to us about your KP-350. Our service team can send you the manual and the advice on checking the seals, and I will pass your request on today. Elena Kovac, Kestrel Pumps"},
+ {"if": ["tom lindqvist"], "say": "Dear Tom Lindqvist, I am sorry about the rattling noise since the service visit. Please run the pump at low speed until an engineer has looked at it, and we will contact you to arrange a visit. Elena Kovac, Kestrel Pumps"},
+ {"if": ["daniel brooks"], "say": "Dear Daniel Brooks, thank you for your message. A hum without a start often means the motor is not getting full power, so please switch the pump off and check the supply to it. If it still hums, our service team will be glad to help. Elena Kovac, Kestrel Pumps"},
+ {"if": ["maria santos"], "say": "Dear Maria Santos, thank you for your interest in three KP-200 pumps. Our sales team will send you the price and the delivery time shortly. Elena Kovac, Kestrel Pumps"}
+]

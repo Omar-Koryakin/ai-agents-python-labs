@@ -1,0 +1,13 @@
+file,category,urgency,order_number
+email_01.txt,order,normal,11194
+email_02.txt,order,high,11102
+email_03.txt,complaint,normal,
+email_04.txt,question,normal,
+email_05.txt,order,normal,11109
+email_06.txt,question,normal,
+email_07.txt,question,low,
+email_08.txt,complaint,high,10438
+email_12.txt,question,high,
+email_13.txt,spam,low,
+email_41.txt,complaint,normal,
+email_50.txt,complaint,normal,10048

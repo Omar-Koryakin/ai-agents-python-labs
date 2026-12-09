@@ -1,0 +1,10 @@
+[
+ {"if": ["1 december 2026"],
+  "json": {"items": [
+   {"owner": "Luis Ortega", "task": "Call the three customers who are waiting for KP-350 quotes and tell them the new delivery date", "due_words": "tomorrow"},
+   {"owner": "Samuel Okafor", "task": "Inspect the new KP-350 pumps and send Hana the report", "due_words": "Monday the 7th"},
+   {"owner": "Hana Mori", "task": "Ask the accountant which format she prefers for the supplier invoices", "due_words": "next week"},
+   {"owner": "Elena Kovac", "task": "Prepare 15 new help desk test questions", "due_words": "Friday the 11th"},
+   {"owner": "Samuel Okafor", "task": "Inspect the new KP-350 pumps when they arrive", "due_words": ""}
+  ]}}
+]

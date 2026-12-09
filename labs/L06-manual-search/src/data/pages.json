@@ -1,0 +1,119 @@
+{
+ "pages": [
+  {
+   "doc": "KP-200_service_manual.pdf",
+   "page": 1,
+   "text": "1. Safety first Read this manual before you install, start or service the pump. Keep it near the pump for later use. The KP-200 is a single phase surface pump for clean water on farms, in workshops and in homes. - Switch off and lock out the power before you open the terminal box or touch the pump. - Never run the pump dry. Running without water destroys the mechanical seal within minutes. - Connect the earth wire. A pump without an earth connection is a shock hazard. - Do not pump flammable liquids, sea water or water above 40 degrees Celsius. - Children must not play with the pump or its controls. Warning: the motor surface can reach 70 degrees Celsius in normal use. Let it cool before you touch it."
+  },
+  {
+   "doc": "KP-200_service_manual.pdf",
+   "page": 2,
+   "text": "2. Product overview The KP-200 is a self-priming centrifugal pump with a stainless steel impeller, a capacitor-start motor and a built-in thermal protector that switches the motor off when it overheats. Specification | Value. Motor power | 0.75 kW. Supply | 230 V, single phase, 50 Hz. Rated current | 4.8 A. Start capacitor | 20 microfarad, 450 V. Maximum flow | 3.6 cubic metres per hour. Maximum head | 42 m. Maximum suction lift | 7 m. Protection class | IP55. Weight | 18 kg. The serial number is on the plate on the motor housing. Quote it in every service request and every warranty claim."
+  },
+  {
+   "doc": "KP-200_service_manual.pdf",
+   "page": 3,
+   "text": "3. Installation 3.1 Location Install the pump on a firm, level base, as close to the water source as possible, in a dry place protected from frost and rain. Leave 30 cm of free space around the motor for cooling air. 3.2 Pipes - Use a suction pipe at least as wide as the pump inlet (1 inch). Never make it narrower. - Fit a foot valve with a strainer at the end of the suction pipe. - Keep the suction pipe rising steadily towards the pump, so no air pockets form. - Support the pipes so their weight does not rest on the pump. 3.3 Electrical connection A qualified electrician must make the connection. Use a 10 A type C circuit breaker and a residual current device of 30 mA. The cable must be at least 1.5 square millimetres. Connect the earth wire first."
+  },
+  {
+   "doc": "KP-200_service_manual.pdf",
+   "page": 4,
+   "text": "4. First start - Fill the pump body with water through the priming plug until it overflows. Close the plug. - Open the valves on the delivery side. - Switch on. Water should arrive within 2 minutes. If it does not, switch off, wait, and prime again. - Check that no pipe joint leaks while the pump runs. The first start after installation is the most common time for dry running. Never skip priming."
+  },
+  {
+   "doc": "KP-200_service_manual.pdf",
+   "page": 5,
+   "text": "5. Operation The pressure switch starts the pump when the pressure falls below the cut-in pressure (factory setting 1.5 bar) and stops it at the cut-out pressure (3.0 bar). The pressure tank keeps the pump from starting for every glass of water. The thermal protector switches the motor off when it overheats. It switches on again by itself after the motor has cooled, usually after about 20 minutes. If it trips again, find the cause (see section 7) before you go on."
+  },
+  {
+   "doc": "KP-200_service_manual.pdf",
+   "page": 6,
+   "text": "6. Maintenance schedule When | What to do. Every month | Look for leaks at the pipe joints and at the shaft. Listen for new noises.. Every 6 months | Clean the foot valve strainer. Check the start capacitor (20 microfarad, plus or minus 5 percent).. Every 6 months | Check the pressure tank pre-charge: 0.2 bar below the cut-in pressure, with the pump off.. Every year | Inspect the mechanical seal. Tighten the terminal screws.. Every 3 years or 8,000 hours | Replace the mechanical seal (part KP2-SEAL-01).. In frost: drain the pump through the drain plug and leave it empty."
+  },
+  {
+   "doc": "KP-200_service_manual.pdf",
+   "page": 7,
+   "text": "7. Troubleshooting Symptom | Likely cause | What to do. The pump hums but does not start | Supply voltage too low (below 207 V) | Measure the voltage at the terminal box while the pump tries to start. Shorten or thicken the cable.. The pump hums but does not start | Start capacitor failed | Test it with a capacitance meter. Replace it if it is outside 19 to 21 microfarad.. The pump hums but does not start | Impeller jammed by dirt or scale | Switch off. Turn the shaft by hand with a screwdriver in the slot at the fan end. Clean the pump.. The pump does not start at all | Thermal protector tripped | Wait 20 minutes for the motor to cool. Find why it overheated.. The motor runs but no water comes | Pump not primed, or air in the suction pipe | Prime again. Check every suction joint for air leaks.. The motor runs but no water comes | Foot valve or strainer blocked | Clean the strainer. Check that the foot valve opens.."
+  },
+  {
+   "doc": "KP-200_service_manual.pdf",
+   "page": 8,
+   "text": "7. Troubleshooting (continued) Symptom | Likely cause | What to do. Unusual noise or vibration | Cavitation: the suction lift is too high | Keep the suction lift under 7 m. Use a wider suction pipe.. Unusual noise or vibration | Worn motor bearings | Have the bearings replaced by a service engineer.. Unusual noise or vibration | Loose mounting or a foreign object | Tighten the base bolts. Open the pump body and remove the object.. The pump starts and stops often | Pressure tank pre-charge wrong | Set the pre-charge 0.2 bar below the cut-in pressure.. The pump starts and stops often | A leak in the system | Close the taps and watch the gauge. Find and fix the leak.. The breaker trips | Water in the terminal box, or a winding fault | Switch off. Dry the terminal box. Have the winding measured.. Water drips at the shaft | Worn mechanical seal | Replace the seal (KP2-SEAL-01).."
+  },
+  {
+   "doc": "KP-200_service_manual.pdf",
+   "page": 9,
+   "text": "8. Spare parts Part | Part number. Mechanical seal | KP2-SEAL-01. Start capacitor 20 microfarad | KP2-CAP-20. Impeller, stainless steel | KP2-IMP-01. Pressure switch 1.5 to 3.0 bar | KP2-PSW-15. Foot valve with strainer, 1 inch | KP2-FV-1. Motor bearings, set | KP2-BRG-SET. Order spare parts from Kestrel Pumps customer service with the pump's serial number."
+  },
+  {
+   "doc": "KP-200_service_manual.pdf",
+   "page": 10,
+   "text": "9. Warranty and service The KP-200 has a 24 month warranty from the date of delivery. The full terms are in the Kestrel Pumps warranty policy. Damage from dry running, wrong voltage or frost is not covered. Customer service: service@kestrel-pumps.example.com. Have the serial number, the order number and a short description of the fault ready."
+  },
+  {
+   "doc": "KP-350_service_manual.pdf",
+   "page": 1,
+   "text": "1. Safety first The KP-350 is a three phase multistage pump for irrigation, small factories and buildings. Only trained people may install and service it. - Lock out all three phases before any work on the pump or the motor. - Never run the pump dry or against a closed valve for more than 2 minutes. - Check the direction of rotation before the first real run (section 4). - Wear gloves: the pump body can be hot after long runs."
+  },
+  {
+   "doc": "KP-350_service_manual.pdf",
+   "page": 2,
+   "text": "2. Product overview Specification | Value. Motor power | 2.2 kW. Supply | 400 V, three phase, 50 Hz. Rated current | 4.7 A. Maximum flow | 12 cubic metres per hour. Maximum head | 55 m. Stages | 4. Maximum water temperature | 60 degrees Celsius. Protection class | IP55. Weight | 34 kg. The KP-350 needs a motor protection relay (overload relay). Set it to the rated current on the motor plate, 4.7 A."
+  },
+  {
+   "doc": "KP-350_service_manual.pdf",
+   "page": 3,
+   "text": "3. Installation - Mount the pump horizontally or vertically on a concrete base with the four anchor bolts. - Fit shut-off valves on both sides of the pump, so it can be removed without draining the system. - Fit a non-return valve on the delivery side. - Use pipe supports: the pump flanges must not carry pipe weight. 3.1 Electrical connection Connect L1, L2 and L3 and the earth in the terminal box. Use a motor protection relay set to 4.7 A and a 16 A three pole breaker. A missing phase makes the motor hum and overheat."
+  },
+  {
+   "doc": "KP-350_service_manual.pdf",
+   "page": 4,
+   "text": "4. First start and direction of rotation Fill the pump completely with water and vent it through the vent screw at the top of the pump body. Start the pump for 2 seconds only and look at the fan: it must turn in the direction of the arrow on the motor housing. If it turns the other way, lock out the power and swap any two of the three phase wires. A pump that runs backwards gives only about a third of its flow and is noisy."
+  },
+  {
+   "doc": "KP-350_service_manual.pdf",
+   "page": 5,
+   "text": "5. Operation Run the pump within its working range: between 3 and 12 cubic metres per hour. Below 3 cubic metres per hour the water inside heats up; above 12 the motor is overloaded. If the overload relay trips, do not reset it more than once. Measure the current in all three phases: they should be within 5 percent of each other."
+  },
+  {
+   "doc": "KP-350_service_manual.pdf",
+   "page": 6,
+   "text": "6. Maintenance schedule When | What to do. Every week | Check for leaks and listen for new noises.. Every 6 months | Check the shaft seals for drips. A few drops a day are normal; a steady drip is not.. Every 2,000 running hours | Grease the motor bearings with 10 g of lithium grease (two shots).. Every year | Measure the motor insulation resistance: at least 10 megaohm.. Every 4 years or 15,000 hours | Replace the shaft seal set (part K35-SEAL-SET).. Check the shaft seals every 6 months even when the pump runs only in summer."
+  },
+  {
+   "doc": "KP-350_service_manual.pdf",
+   "page": 7,
+   "text": "7. Troubleshooting Symptom | Likely cause | What to do. The motor hums but does not start | One phase missing | Check the three fuses or the breaker. Measure 400 V between every pair of phases.. Low flow and loud noise | Wrong direction of rotation | Swap two of the three phase wires (section 4).. The overload relay trips | Relay set too low, or flow above 12 cubic metres per hour | Set the relay to 4.7 A. Throttle the delivery valve.. Unusual vibration | Pump running outside its working range | Keep the flow between 3 and 12 cubic metres per hour.. Unusual vibration | Worn bearings or a loose base | Grease or replace the bearings. Tighten the anchor bolts.. Steady drip at the shaft | Worn shaft seal | Replace the seal set K35-SEAL-SET.. Pressure falls slowly when the pump stops | Non-return valve leaking | Clean or replace the non-return valve.."
+  },
+  {
+   "doc": "KP-350_service_manual.pdf",
+   "page": 8,
+   "text": "8. Spare parts Part | Part number. Shaft seal set | K35-SEAL-SET. Motor bearings, set | K35-BRG-SET. Impeller stage | K35-STG-01. Vent screw with O-ring | K35-VENT-01. Terminal box cover with gasket | K35-TBC-01."
+  },
+  {
+   "doc": "KP-350_service_manual.pdf",
+   "page": 9,
+   "text": "9. Warranty and service The KP-350 has a 24 month warranty from the date of delivery (Kestrel Pumps warranty policy). Damage from running backwards for long periods, from a missing phase without a protection relay, or from dry running is not covered. Service requests: service@kestrel-pumps.example.com with the serial number, the order number and the running hours."
+  },
+  {
+   "doc": "Kestrel_warranty_policy.pdf",
+   "page": 1,
+   "text": "1. What the warranty covers Kestrel Pumps repairs or replaces, free of charge, any pump that fails because of a fault in materials or workmanship within the warranty period. Product | Warranty period. KP-200 | 24 months from delivery. KP-350 | 24 months from delivery. KP-500 | 36 months from delivery. Spare parts | 12 months from delivery. Wear parts (mechanical seals, shaft seals, bearings) are covered for 12 months only."
+  },
+  {
+   "doc": "Kestrel_warranty_policy.pdf",
+   "page": 2,
+   "text": "2. What the warranty does not cover - Damage from dry running. - Damage from a wrong supply voltage, a missing phase, or no motor protection where the manual asks for one. - Frost damage. - Pumps opened or repaired by anyone other than Kestrel Pumps or an authorised service partner. - Pumping liquids other than clean water. - Normal wear of wear parts after 12 months."
+  },
+  {
+   "doc": "Kestrel_warranty_policy.pdf",
+   "page": 3,
+   "text": "3. How to make a claim - Send the claim within 30 days of the fault to service@kestrel-pumps.example.com. - Give the order number, the serial number, the date of installation and a description of the fault. - Add photos of the pump, the plate and the installation. - Do not send the pump back before Kestrel Pumps asks for it. Kestrel Pumps answers every claim within 10 working days."
+  },
+  {
+   "doc": "Kestrel_warranty_policy.pdf",
+   "page": 4,
+   "text": "4. Decisions and refunds A claim can end in a repair, a replacement pump, or a refund. Repairs come first; a replacement is offered when a repair would take more than 10 working days. A refund above 500 US dollars needs the approval of the operations manager. Refunds are paid to the original payment method within 14 days of the decision. Kestrel Pumps pays the shipping for accepted claims. For rejected claims the customer pays the return shipping."
+  }
+ ]
+}

@@ -1,0 +1,61 @@
+customer_id,name,company,email,region
+C001,Aisha Rahman,Rahman Building Services,aisha.rahman@example.org,East
+C002,Daniel Brooks,Brooks Family Farm,d.brooks@example.com,North
+C003,Maria Santos,Santos Irrigation,m.santos@example.com,South
+C004,Rafael Costa,Costa Engineering,rafael.costa@example.org,South
+C005,Aisha Mensah,Mensah Irrigation,aisha.mensah@example.com,East
+C006,Kwame Novak,Novak Vineyards,kwame.novak@example.com,West
+C007,Nora Berg,Berg Plumbing,nora.berg@example.org,East
+C008,Priya Khalil,Khalil Facilities,priya.khalil@example.org,North
+C009,Elif Berg,Berg Irrigation,elif.berg@example.net,East
+C010,Fatima Diallo,Diallo Building Services,fatima.diallo@example.net,East
+C011,Aisha Vogel,Vogel Facilities,aisha.vogel@example.org,West
+C012,Sofia Santos,Santos Dairy,sofia.santos@example.net,West
+C013,Lena Novak,Novak Dairy,lena.novak@example.net,West
+C014,Mateo Khalil,Khalil Water Works,mateo.khalil@example.org,West
+C015,Carlos Khalil,Khalil Vineyards,carlos.khalil@example.net,North
+C016,Carlos Ferreira,Ferreira Building Services,carlos.ferreira@example.com,North
+C017,Samir Mensah,Mensah Dairy,samir.mensah@example.org,South
+C018,Hannah Morales,Morales Plumbing,hannah.morales@example.com,West
+C019,Nora Weber,Weber Water Works,nora.weber@example.org,West
+C020,Nora Malik,Malik Water Works,nora.malik@example.net,West
+C021,Ingrid Morales,Morales Dairy,ingrid.morales@example.org,South
+C022,Fatima Boateng,Boateng Greenhouses,fatima.boateng@example.com,North
+C023,Tom Petrov,Petrov Engineering,tom.petrov@example.org,West
+C024,Priya Khalil,Khalil Plumbing,priya.khalil@example.org,West
+C025,Ibrahim Fischer,Fischer Vineyards,ibrahim.fischer@example.org,North
+C026,Kwame Malik,Malik Facilities,kwame.malik@example.org,North
+C027,Ibrahim Aziz,Aziz Water Works,ibrahim.aziz@example.org,West
+C028,Yara Okoye,Okoye Dairy,yara.okoye@example.net,West
+C029,Maria Petrov,Petrov Greenhouses,maria.petrov@example.org,East
+C030,Peter Haddad,Haddad Dairy,peter.haddad@example.com,West
+C031,Yara Rahman,Rahman Irrigation,yara.rahman@example.com,West
+C032,Carlos Chen,Chen Irrigation,carlos.chen@example.net,South
+C033,Lucia Novak,Novak Engineering,lucia.novak@example.com,East
+C034,Nora Costa,Costa Facilities,nora.costa@example.com,North
+C035,Jonas Larsen,Larsen Engineering,jonas.larsen@example.net,West
+C036,Samir Yilmaz,Yilmaz Building Services,samir.yilmaz@example.net,South
+C037,Hannah Ruiz,Ruiz Building Services,hannah.ruiz@example.net,East
+C038,Maria Rossi,Rossi Building Services,maria.rossi@example.com,East
+C039,Leon Rossi,Rossi Dairy,leon.rossi@example.com,South
+C040,Mateo Morales,Morales Irrigation,mateo.morales@example.com,East
+C041,Viktor Iyer,Iyer Farm,viktor.iyer@example.com,West
+C042,Jonas Larsen,Larsen Greenhouses,jonas.larsen@example.org,East
+C043,Ibrahim Ruiz,Ruiz Engineering,ibrahim.ruiz@example.com,South
+C044,Carlos Fischer,Fischer Plumbing,carlos.fischer@example.org,East
+C045,Ibrahim Mensah,Mensah Plumbing,ibrahim.mensah@example.net,North
+C046,Mei Alvarez,Alvarez Farm,mei.alvarez@example.com,South
+C047,Daniel Petrov,Petrov Water Works,daniel.petrov@example.com,West
+C048,Lena Costa,Costa Plumbing,lena.costa@example.org,North
+C049,Omar Nilsen,Nilsen Water Works,omar.nilsen@example.com,South
+C050,Nora Vogel,Vogel Building Services,nora.vogel@example.org,East
+C051,Sofia Chen,Chen Dairy,sofia.chen@example.com,West
+C052,Fatima Okoye,Okoye Facilities,fatima.okoye@example.com,East
+C053,Ibrahim Weber,Weber Dairy,ibrahim.weber@example.org,West
+C054,Hannah Diallo,Diallo Irrigation,hannah.diallo@example.net,East
+C055,Kwame Novak,Novak Plumbing,kwame.novak@example.com,North
+C056,Maria Morales,Morales Vineyards,maria.morales@example.net,East
+C057,Sofia Chen,Chen Building Services,sofia.chen@example.com,East
+C058,Ingrid Chen,Chen Plumbing,ingrid.chen@example.com,East
+C059,Elif Haddad,Haddad Engineering,elif.haddad@example.org,East
+C060,Peter Nilsen,Nilsen Greenhouses,peter.nilsen@example.com,West

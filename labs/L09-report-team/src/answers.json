@@ -1,0 +1,12 @@
+[
+ {"if": ["report to check", "week 47"], "say": "NOTES: please explain why sales went down."},
+ {"if": ["report to check", "are still open"], "say": "APPROVED"},
+ {"if": ["report to check"], "say": "NOTES: please say how many tickets are still open."},
+ {"if": ["reviewer notes", "week 47"], "say": "Week 47 had 26 orders and $86,920 in sales, down from $95,810 in week 46. Two tickets are still open."},
+ {"if": ["reviewer notes"], "say": "Week 46 had 27 orders and $95,810 in sales, up from $77,240 in week 45. Seven tickets were opened, and four are still open."},
+ {"if": ["facts found: none yet"], "say": "data"},
+ {"if": ["report written: none yet"], "say": "writer"},
+ {"if": ["report written:"], "say": "done"},
+ {"if": ["facts:", "week 47"], "say": "Week 47 had 26 orders and $86,920 in sales."},
+ {"if": ["facts:"], "say": "Week 46 had 27 orders and $95,810 in sales. Week 45 had $77,240."}
+]
