@@ -47,7 +47,7 @@ These labs come from my course **[AI Agents & Agentic AI with Python, Ollama & n
 
 ## About me
 
-I'm Omar Koryakin, a quality manager and engineer in Taiwan. I've taught online since 2021, and almost 40,000 people have learned with me. Every lab here is built on the kind of work I do on the job. More free material: [github.com/Omar-Koryakin](https://github.com/Omar-Koryakin). All my courses: [Udemy](https://www.udemy.com/user/omarkoryakin/). Free lessons: [YouTube](https://www.youtube.com/@OmarKoryakin).
+I'm Omar Koryakin, a quality manager and engineer in Taiwan. I've taught online since 2021, and tens of thousands of people have learned with me. Every lab here is built on the kind of work I do on the job. More free material: [github.com/Omar-Koryakin](https://github.com/Omar-Koryakin). All my courses: [Udemy](https://www.udemy.com/user/omarkoryakin/). Free lessons: [YouTube](https://www.youtube.com/@OmarKoryakin).
 
 ## Licence
 
